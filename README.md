@@ -192,6 +192,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0412-fizz-buzz](https://github.com/govindsinghy162-hue/Leetcode_solns/tree/master/0412-fizz-buzz) |
 | [1920-build-array-from-permutation](https://github.com/govindsinghy162-hue/Leetcode_solns/tree/master/1920-build-array-from-permutation) |
 | [1929-concatenation-of-array](https://github.com/govindsinghy162-hue/Leetcode_solns/tree/master/1929-concatenation-of-array) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/govindsinghy162-hue/Leetcode_solns/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -246,6 +247,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1528-shuffle-string](https://github.com/govindsinghy162-hue/Leetcode_solns/tree/master/1528-shuffle-string) |
 | [2409-count-days-spent-together](https://github.com/govindsinghy162-hue/Leetcode_solns/tree/master/2409-count-days-spent-together) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/govindsinghy162-hue/Leetcode_solns/tree/master/3331-find-subtree-sizes-after-changes) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/govindsinghy162-hue/Leetcode_solns/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/govindsinghy162-hue/Leetcode_solns/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/govindsinghy162-hue/Leetcode_solns/tree/master/3863-minimum-operations-to-sort-a-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/govindsinghy162-hue/Leetcode_solns/tree/master/3884-first-matching-character-from-both-ends) |
@@ -283,6 +285,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0071-simplify-path](https://github.com/govindsinghy162-hue/Leetcode_solns/tree/master/0071-simplify-path) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/govindsinghy162-hue/Leetcode_solns/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/govindsinghy162-hue/Leetcode_solns/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Monotonic Stack
 |  |
 | ------- |
