@@ -49,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1920-build-array-from-permutation](https://github.com/govindsinghy162-hue/Leetcode_solns/tree/master/1920-build-array-from-permutation) |
 | [1929-concatenation-of-array](https://github.com/govindsinghy162-hue/Leetcode_solns/tree/master/1929-concatenation-of-array) |
 | [2256-minimum-average-difference](https://github.com/govindsinghy162-hue/Leetcode_solns/tree/master/2256-minimum-average-difference) |
+| [2295-replace-elements-in-an-array](https://github.com/govindsinghy162-hue/Leetcode_solns/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/govindsinghy162-hue/Leetcode_solns/tree/master/2301-match-substring-after-replacement) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/govindsinghy162-hue/Leetcode_solns/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/govindsinghy162-hue/Leetcode_solns/tree/master/3331-find-subtree-sizes-after-changes) |
@@ -195,6 +196,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0412-fizz-buzz](https://github.com/govindsinghy162-hue/Leetcode_solns/tree/master/0412-fizz-buzz) |
 | [1920-build-array-from-permutation](https://github.com/govindsinghy162-hue/Leetcode_solns/tree/master/1920-build-array-from-permutation) |
 | [1929-concatenation-of-array](https://github.com/govindsinghy162-hue/Leetcode_solns/tree/master/1929-concatenation-of-array) |
+| [2295-replace-elements-in-an-array](https://github.com/govindsinghy162-hue/Leetcode_solns/tree/master/2295-replace-elements-in-an-array) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/govindsinghy162-hue/Leetcode_solns/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Prefix Sum
 |  |
@@ -313,6 +315,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0560-subarray-sum-equals-k](https://github.com/govindsinghy162-hue/Leetcode_solns/tree/master/0560-subarray-sum-equals-k) |
 | [1189-maximum-number-of-balloons](https://github.com/govindsinghy162-hue/Leetcode_solns/tree/master/1189-maximum-number-of-balloons) |
 | [1202-smallest-string-with-swaps](https://github.com/govindsinghy162-hue/Leetcode_solns/tree/master/1202-smallest-string-with-swaps) |
+| [2295-replace-elements-in-an-array](https://github.com/govindsinghy162-hue/Leetcode_solns/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/govindsinghy162-hue/Leetcode_solns/tree/master/2301-match-substring-after-replacement) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/govindsinghy162-hue/Leetcode_solns/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3934-smallest-unique-subarray](https://github.com/govindsinghy162-hue/Leetcode_solns/tree/master/3934-smallest-unique-subarray) |
