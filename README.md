@@ -48,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1822-sign-of-the-product-of-an-array](https://github.com/govindsinghy162-hue/Leetcode_solns/tree/master/1822-sign-of-the-product-of-an-array) |
 | [1920-build-array-from-permutation](https://github.com/govindsinghy162-hue/Leetcode_solns/tree/master/1920-build-array-from-permutation) |
 | [1929-concatenation-of-array](https://github.com/govindsinghy162-hue/Leetcode_solns/tree/master/1929-concatenation-of-array) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/govindsinghy162-hue/Leetcode_solns/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2256-minimum-average-difference](https://github.com/govindsinghy162-hue/Leetcode_solns/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/govindsinghy162-hue/Leetcode_solns/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/govindsinghy162-hue/Leetcode_solns/tree/master/2301-match-substring-after-replacement) |
@@ -141,6 +142,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1186-maximum-subarray-sum-with-one-deletion](https://github.com/govindsinghy162-hue/Leetcode_solns/tree/master/1186-maximum-subarray-sum-with-one-deletion) |
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/govindsinghy162-hue/Leetcode_solns/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/govindsinghy162-hue/Leetcode_solns/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/govindsinghy162-hue/Leetcode_solns/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/govindsinghy162-hue/Leetcode_solns/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/govindsinghy162-hue/Leetcode_solns/tree/master/3882-minimum-xor-path-in-a-grid) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/govindsinghy162-hue/Leetcode_solns/tree/master/3946-maximum-number-of-items-from-sale-i) |
@@ -278,6 +280,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1254-number-of-closed-islands](https://github.com/govindsinghy162-hue/Leetcode_solns/tree/master/1254-number-of-closed-islands) |
 | [1572-matrix-diagonal-sum](https://github.com/govindsinghy162-hue/Leetcode_solns/tree/master/1572-matrix-diagonal-sum) |
 | [1672-richest-customer-wealth](https://github.com/govindsinghy162-hue/Leetcode_solns/tree/master/1672-richest-customer-wealth) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/govindsinghy162-hue/Leetcode_solns/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/govindsinghy162-hue/Leetcode_solns/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/govindsinghy162-hue/Leetcode_solns/tree/master/3882-minimum-xor-path-in-a-grid) |
 ## Linked List
