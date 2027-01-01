@@ -361,6 +361,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0004-median-of-two-sorted-arrays](https://github.com/govindsinghy162-hue/Leetcode_solns/tree/master/0004-median-of-two-sorted-arrays) |
 | [0069-sqrtx](https://github.com/govindsinghy162-hue/Leetcode_solns/tree/master/0069-sqrtx) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/govindsinghy162-hue/Leetcode_solns/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0278-first-bad-version](https://github.com/govindsinghy162-hue/Leetcode_solns/tree/master/0278-first-bad-version) |
 | [0287-find-the-duplicate-number](https://github.com/govindsinghy162-hue/Leetcode_solns/tree/master/0287-find-the-duplicate-number) |
 | [0713-subarray-product-less-than-k](https://github.com/govindsinghy162-hue/Leetcode_solns/tree/master/0713-subarray-product-less-than-k) |
 | [3934-smallest-unique-subarray](https://github.com/govindsinghy162-hue/Leetcode_solns/tree/master/3934-smallest-unique-subarray) |
@@ -484,4 +485,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/govindsinghy162-hue/Leetcode_solns/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/govindsinghy162-hue/Leetcode_solns/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
